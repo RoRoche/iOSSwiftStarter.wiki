@@ -11,7 +11,7 @@ Although it's simple, it gathers some classical jobs when writing an application
 
 Let's discover what's hiding under the hood!
 
-## [[Dependency management]]
+### [[Dependency management]]
 
 [[Consuming REST API]]
 
