@@ -11,4 +11,18 @@ Although it's simple, it gathers some classical jobs when writing an application
 
 Let's discover what's hiding under the hood!
 
+# [[Dependency management]]
+[[Consuming REST API]]
+[[Managing jobs]]
+[[Communication between components with passing data]]
+[[Data persistence]]
+[[Make thinner view controllers]]
+[[The VIPER architecture]]
+[[Unit testing]]
+
+
+
+[[Relevant libraries]]
+[[Relevant tools]]
+[[Relevant resources]]
 [[Bibliography]]
