@@ -10,3 +10,5 @@ Although it's simple, it gathers some classical jobs when writing an application
 * architecture the logical layer and navigation between screens
 
 Let's discover what's hiding under the hood!
+
+[[Bibliography]]
