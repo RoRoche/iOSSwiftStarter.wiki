@@ -13,29 +13,29 @@ Let's discover what's hiding under the hood!
 
 ### [[Dependency management]]
 
-[[Consuming REST API]]
+### [[Consuming REST API]]
 
-[[Managing jobs]]
+### [[Managing jobs]]
 
-[[Communication between components with passing data]]
+### [[Communication between components with passing data]]
 
-[[Data persistence]]
+### [[Data persistence]]
 
-[[Make thinner view controllers]]
+### [[Make thinner view controllers]]
 
-[[The VIPER architecture]]
+### [[The VIPER architecture]]
 
-[[Unit testing]]
+### [[Unit testing]]
 
-## Conclusion
+### Conclusion
 
 All these tools/libraries combined together lead us to a clear, clean, reliable and testable project template where we can add and maintain features (i.e. modules) easily, in a very intelligible way. 
 What we've got is a robust arsenal of components that are interchangeable if needed.
 
-[[Relevant libraries]]
+### [[Relevant libraries]]
 
-[[Relevant tools]]
+### [[Relevant tools]]
 
-[[Relevant resources]]
+### [[Relevant resources]]
 
-[[Bibliography]]
+### [[Bibliography]]
