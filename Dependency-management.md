@@ -32,3 +32,9 @@ $ pod install
 ```
 
 will download each one in the `Pods` directory.
+
+Then, the project must be opened thanks to the following command line:
+
+```
+open {{Project_Name}}.xcworkspace
+```
