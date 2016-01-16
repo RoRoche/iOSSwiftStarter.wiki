@@ -1,4 +1,4 @@
-To manage the dependencies to various tools and libraries our project will rely on, I chose to use [CocoaPods]() .
+To manage the dependencies to various tools and libraries our project will rely on, I chose to use [CocoaPods](https://cocoapods.org/) .
 
 First of all, I had to install it via:
 
