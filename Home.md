@@ -11,31 +11,28 @@ Although it's simple, it gathers some classical jobs when writing an application
 
 Let's discover what's hiding under the hood!
 
-### [[Dependency management]]
+### [[01. Dependency management]]
 
-### [[Consuming REST API]]
+### [[02. Consuming REST API]]
 
-### [[Managing jobs]]
+### [[03. Managing jobs]]
 
-### [[Communication between components with passing data]]
+### [[04. Communication between components with passing data]]
 
-### [[Data persistence]]
+### [[05. Data persistence]]
 
-### [[Make thinner view controllers]]
+### [[06. Make thinner view controllers]]
 
-### [[The VIPER architecture]]
+### [[07. The VIPER architecture]]
 
-### [[Unit testing]]
+### [[08. Unit testing]]
 
-### Conclusion
+### [[09. Conclusion]]
 
-All these tools/libraries combined together lead us to a clear, clean, reliable and testable project template where we can add and maintain features (i.e. modules) easily, in a very intelligible way. 
-What we've got is a robust arsenal of components that are interchangeable if needed.
+### [[10. Relevant libraries]]
 
-### [[Relevant libraries]]
+### [[11. Relevant tools]]
 
-### [[Relevant tools]]
-
-### [[Relevant resources]]
+### [[12. Relevant resources]]
 
 ### [[Bibliography]]
