@@ -1,3 +1,5 @@
+![Swift logo](https://raw.githubusercontent.com/RoRoche/iOSSwiftStarter/master/assets/logo_swift.png)
+
 By writing this paper, my goal is to describe how I came up with the iOS app architecture I suggest.
 It's a step by step writing to follow the reasons bringing me to set up the different components I chose.
 
